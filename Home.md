@@ -1,4 +1,4 @@
 Welcome to the UnSHACLed wiki!
 
-This is where our precious documentation lives. These documents include:
+This is where our precious documentation lives. The documents stored here include:
   * A description of our [branching strategy and GitHub workflow](Branching-strategy).
