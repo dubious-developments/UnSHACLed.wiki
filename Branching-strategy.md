@@ -23,21 +23,21 @@ This leaves us with four distinct entities:
 
 Clearly, the server that transmits the client application to users depends on the client application&mdash;it needs to know which pages to serve&mdash;and both the client and the communication server depend on the communication protocol.
 
-Other than the dependencies noted here, however, there are no additional dependencies.
+Note that the dependencies described so far are the only *true* dependencies between components.
 
 ## Invariants: an overview of repositories, forks and branches
 
-To keep false dependencies between the components noted in the previous section from creeping into our codebase, we will create three different "main" repositories: one for the client application, one for the server that transmits the client application and one for the server that connects clients.
+To keep false inter-component dependencies from creeping into our codebase, we will create three different "main" repositories: one for the client application, one for the server that transmits the client application and one for the server that connects clients.
 
 Each of these main repositories contain a `master` branch that at all times contains a release candidate that passes all automated tests. To resolve the dependency of the client-transmitting server on the client itself, the server's `master` branch includes the client repository as a `git` submodule.
 
-Additionally, we will create a release repository that contains both types of server via inclusion as `git` submodules. This repository's `master` branch is a release, tested and approved by quality assurance.
+Additionally, we will create a "waterfall" repository that contains both types of server via inclusion as `git` submodules. This repository's `master` branch is a release, tested and approved by quality assurance.
 
 Each team member can have their own fork of every main repository. Like the main repository, these forks are hooked up to the CI server and the forks' CI configuration is the same as the main repository's. Unlike the main repository, almost all activity in these forks happens on branches that focus on a specific feature, refactor, or other change. The `master` branch can remain mostly untouched in team members' forks.
 
 ## Workflow
 
-  1. To create a new release, the quality assurance manager forks the `master` branch of the release repository, updates the server submodules and goes through the product's functionality. If no defects are found, the release branch is merged into the `master` branch. The CI server automatically builds, packages, uploads and deploys the resulting version to our production server.
+  1. To create a new release, the quality assurance manager forks the `master` branch of the waterfall repository, updates the server submodules and goes through the product's functionality. If no defects are found, the release branch is merged into the `master` branch. The CI server automatically builds, packages, uploads and deploys the resulting version to our production server.
 
   2. When someone wants to merge the changes they made in a branch within their repository, they post a pull request to the `master` branch of the relevant repository. CI performs a hypothetical merge of the pull request, builds it and tests it. At least one person must then (or in parallel with the CI build) review the pull request, possibly requesting changes. Once the CI green-lights the merge and all reviewers approve (that is, they decide that no further changes to the pull request are warranted), either the person who posted the pull request or one of the reviewers can merge the pull request into the `master` branch.
 
