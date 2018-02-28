@@ -29,6 +29,28 @@ Concretely, the model exposes
 
 The persistence layer stands in direct communication with the account manager to forward and retrieve changes to and from the CVS repository. As such the persistence layer acts as the bridge between the repository (the shared, persistent representation) and the model (the local representation). In order to accomplish this functionality the persistence layer must modulate between the internal representation, as contained by the model, and the external representation, as stored within the CVS repository or newly loaded files.
 
+```ts
+/**
+* Create a new file with the given name.
+*/
+public insert (uri: string): void;
+
+/**
+* 
+*/
+public find (uri: string): void;
+
+/**
+*
+*/
+public delete(uri: string): void;
+
+/**
+*
+*/
+public update (uri: string): void;
+```
+
 ## Layout system
 
 The layout system responds to changes in the graph as maintained by the model with an update consisting of a transformation to the graph's layout. This transformation is accomplished by interaction with an external API. This change in layout is then observed by the GUI, which proceeds to visualize the change. The graph layout is essentially contained within the internal representation of the graph which is stored inside the model---likely, every node within this representation will have coordinate fields---and is therefore itself an internal representation of the eventual on-screen coordinates.
@@ -48,7 +70,23 @@ The account manager is responsible for managing all user information. An end use
 The account manager (tentatively) exposes the following functionality (to the GUI):
 
 ```ts
+/**
+* Allows the a user to gain access to his/her GitHub account.
+*/
 public login(username: string, password: string): void;
+```
+
+and the following (to the Persistence Layer):
+```ts
+/**
+* Commit and push local changes to repository.
+*/
+public push(data: GitData): void;
+
+/**
+* Pull changes from the remote repository.
+*/
+public pull(data: GitData): void;
 ```
 
 ## Generator
