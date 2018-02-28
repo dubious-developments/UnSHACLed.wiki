@@ -38,3 +38,8 @@ For the first sprints we already decided that I am a part of the frontend team c
 
 * **Quality control skill** I have very little experience with this skill and role. Since I already know how to write quality code and documentation (and monitor that the rest of the team does this as well), I never had to make decisions like: “Is this product ready for delivery?” or “Is this product of the expected quality?”. Since these last decisions seem crucial to me for realizing a good prototype (or even a complete product) I hope I learn making these decisions by trying it. Since every sprint we need to deliver a working product. At the end of this course I want to be able to make such decisions without doubt.
 
+## Freek Verschelden
+
+* **Communication skills ** A skill I want to improve on is communication. My current level of this skill is decent but there is definitely room for improvement. For me, improving the communication skills conclude several aspects. One being good communication within the project team, as well as with the customer. Another aspect is the improvement of my current level of the English language. At the end of the course, I should be able to both communicate better and more frequently as well as obtain an increased level in English.
+
+* **Planning skills ** At the moment my planning skills are not that good. I have the tendency to frequently postpone tasks untill their deadline is near. Obviously this skill should be improved, not only for this project but for many other aspects as well. During the project, I will try to improve on this skill by avoiding postponing given tasks and complete them as soon as possible. Hence, aiming to not only overcome this problem for myself but also to prevent others from waiting for my completion.
