@@ -52,7 +52,7 @@ to grow as a project manager by enhancing my:
 1. communicative skills.
 2. organizational skills.
 Below each of these are described in more detail.
-1. Communicative skills
+### 1. Communicative skills
 As a project manager, firstly it is my task to make sure the communication between the different
 sub-teams of our team flows as smoothly as possible. Secondly it is also my responsibility to communicate with individual team members if there would by a problem, e.g. he/she is not doing
 any work, he/she is not responding to any messages, ... .
@@ -73,7 +73,10 @@ project myself, ...). I should also alert a student when he/she is not deliverin
 I think the team consists of responsible, hard-working members so I think, hope this might not be
 necessary. This item as a whole is something I have studied the theory of, but have not practiced
 a lot.
-2. Organizational skills As a project manager it is my task to make a planning and make sure
+
+### 2. Organizational skills 
+
+As a project manager it is my task to make a planning and make sure
 everyone sticks to that planning.
 Currently I am pretty good at making a planning, but a problem I often encounter is trying to perform
 a task perfectly which causes me to not be able to stay on track of schedule. This perfectionism often
