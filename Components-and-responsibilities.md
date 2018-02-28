@@ -2,7 +2,28 @@ UnSHACLed's design includes a number of components. This page lists these compon
 
 ## Model
 
-The model's responsibility is to maintain the local state of the system (client-side). In order to accomplish this, the model allows other components to register themselves as observers of this state, so that they can be notified of any relevant changes to this local state. These other components can push updates to a queue within the model; these updates are then to be processed as the model sees fit. 
+The model's responsibility is to maintain the local state of the system (client-side). In order to accomplish this, the model allows other components to register themselves as observers of this state, so that they can be notified of any relevant changes to this local state. These other components can push updates to a queue within the model; these updates are then to be processed as the model sees fit.
+
+Concretely, the model exposes
+  * `public registerObserver(observer: ModelObserver): void`, a method that allows other components to register observers and
+  * `public readonly tasks: TaskProcessor<ModelData, ModelTaskMetadata>`, a task processor sub-component that can be instructed to run one or more tasks in an order that is determined by the model (as opposed to some outside component). A `TaskProcessor<TData, TTaskMetadata>` exposes the following API:
+
+    ```ts
+    /**
+     * Schedules a task for execution by this processor.
+     */
+    public schedule(task: ProcessorTask<TData, TTaskMetadata>): void;
+
+    /**
+     * Deschedules a task and executes it.
+     */
+    public processTask(): void;
+
+    /**
+     * Tells if the model's task schedule is empty.
+    */
+    public get isScheduleEmpty(): boolean;
+    ```
 
 ## Persistence layer
 
