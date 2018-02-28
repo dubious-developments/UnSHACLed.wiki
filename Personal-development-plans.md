@@ -42,4 +42,26 @@ For the first sprints we already decided that I am a part of the frontend team c
 
 * **Communication skills** A skill I want to improve on is communication. My current level of this skill is decent but there is definitely room for improvement. For me, improving the communication skills conclude several aspects. One being good communication within the project team, as well as with the customer. Another aspect is the improvement of my current level of the English language. At the end of the course, I should be able to both communicate better and more frequently as well as obtain an increased level in English.
 
-* **Planning skills** At the moment my planning skills are not that good. I have the tendency to frequently postpone tasks untill their deadline is near. Obviously this skill should be improved, not only for this project but for many other aspects as well. During the project, I will try to improve on this skill by avoiding postponing given tasks and complete them as soon as possible. Hence, aiming to not only overcome this problem for myself but also to prevent others from waiting for my completion.
+* **Planning skills** At the moment my planning skills are not that good. I have the tendency to frequently postpone tasks until their deadline is near. Obviously this skill should be improved, not only for this project but for many other aspects as well. During the project, I will try to improve on this skill by avoiding postponing given tasks and complete them as soon as possible. Hence, aiming to not only overcome this problem for myself but also to prevent others from waiting for my completion.
+
+## Matthias Langhendries 
+
+I am the project manager of my group. I want to use this course/semester to grow as much as possible as a project manager. Therefore the 2 skills I want to improve are both related to my function. I want to grow as a project manager by enhancing my:
+\begin{enumerate}
+\item \textbf{communicative} skills.
+\item \textbf{organizational} skills.
+\end{enumerate}
+Below each of these are described in more detail. \\ \\
+\textbf{\underline{1. Communicative skills}} \\
+As a project manager, firstly it is my task to make sure the \textbf{communication between the different sub-teams} of our team flows as smoothly as possible. Secondly it is also my responsibility to \textbf{communicate with individual team members if there would by a problem}, e.g. he/she is not doing any work, he/she is not responding to any messages, ... . \\
+My \textbf{prior knowledge} and experience consists of taking a few courses of the Teacher Education and Training program. The best important aspects of these courses related to my position are: motivating students, communicating clearly, communicating to reach a certain goal, giving feedback, non-verbal communication, ... . This seems like a nice, long list, but I want to stress that my experience in practice is fairly low. Therefore, this semester seems like the ideal chance for me to use all this theory and use it in practice. \\
+To make sure the communication between the different sub-teams runs smoothly, I will \textbf{try to accomplish following intends}: 
+\begin{itemize}
+\item Communicate as fast possible when someone requests it. This requires me to continuously check communication channels (e.g. Slack, e-mail, but also real life). This is something I already do. But it also requires me to give a response as fast as possible. This is an aspect I can improve.  
+\item  Motivate team members. It is each team member's own responsibility to deliver enough work. However I believe a good team leader should definitely try to motivate the whole team as much as possible (e.g. by praising the members that deliver good work, being enthusiastic about the project myself, ...). I should also alert a student when he/she is not delivering enough work. But I think the team consists of responsible, hard-working members so I think, hope this might not be necessary. This item as a whole is something I have studied the theory of, but have not practiced a lot. 
+\end{itemize}
+\textbf{\underline{2. Organizational skills}}
+As a project manager it is my task to\textbf{ make a planning} and make sure everyone sticks to that planning. \\
+Currently I am pretty good at making a planning, but a problem I often encounter is trying to perform a task perfectly which causes me to not be able to stay on track of schedule. This perfectionism often only yields small benefits for the invested time. \\ Definitely for larger projects, like this, this is a very important skill, which I can improve.
+\\ \\
+I want to end this document by addressing the reader (probably my fellow team members and the teachers of this course). I am always open for feedback, even for the smallest detail. If I made a decision you think was not correct or communicated wrongly, let me know, even if it is only a small issue. This way I can improve myself as much as possible.
