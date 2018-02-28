@@ -93,5 +93,9 @@ The generator's main responsibility comprises the inference of SHACL constraints
 The Generator (tentatively) exposes the following functionality:
 
 ```ts
+/**
+ * Generates constraints from a given set of data. 
+ * Fetches data from the model, then infers constraints based on this data.
+ */
 public generate(): void;
 ```
