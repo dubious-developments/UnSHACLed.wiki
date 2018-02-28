@@ -89,3 +89,9 @@ public pull(data: GitData): void;
 ## Generator
 
 The generator's main responsibility comprises the inference of SHACL constraints from data. Via the GUI the users indicates that he or she wants to infer constraints from a given selection of nodes or a new loaded file, upon which the generator performs this conversion by queuing an update for the model to process.
+
+The Generator (tentatively) exposes the following functionality:
+
+```ts
+public generate(): void;
+```
