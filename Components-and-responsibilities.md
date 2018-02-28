@@ -4,6 +4,8 @@ UnSHACLed's design includes a number of components. This page lists these compon
 
 ## Persistence layer
 
+## Layout engine
+
 ## Constraint checker
 
 ## Graphical user interface
