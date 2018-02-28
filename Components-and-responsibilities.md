@@ -45,6 +45,12 @@ The GUI responds to user input by queuing updates to the state of the model and 
 
 The account manager is responsible for managing all user information. An end user can login using the GUI, which will use the account manager for handling the login logic, which actually comprises logging into a CVS (e.g. GitHub). Later, when the end user wants to save or open a file, these credentials can be used to access the CVS repository. That way the account manager hides pushing and pulling from the end user, giving the end user the impression that they are using a regular file open/save mechanism.
 
+The account manager (tentatively) exposes the following functionality (to the GUI):
+
+```ts
+public login(username: string, password: string): void;
+```
+
 ## Generator
 
 The generator's main responsibility comprises the inference of SHACL constraints from data. Via the GUI the users indicates that he or she wants to infer constraints from a given selection of nodes or a new loaded file, upon which the generator performs this conversion by queuing an update for the model to process.
