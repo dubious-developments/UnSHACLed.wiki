@@ -29,25 +29,22 @@ Concretely, the model exposes
 
 The persistence layer stands in direct communication with the account manager to forward and retrieve changes to and from the CVS repository. As such the persistence layer acts as the bridge between the repository (the shared, persistent representation) and the model (the local representation). In order to accomplish this functionality the persistence layer must modulate between the internal representation, as contained by the model, and the external representation, as stored within the CVS repository or newly loaded files.
 
+The persistence layer exposes the following functionality:
+
 ```ts
 /**
-* Create a new file with the given name.
-*/
+ * Create a new file with the given name.
+ */
 public insert (uri: string): void;
 
 /**
-* 
-*/
+ * Open a file with the given name.
+ */
 public find (uri: string): void;
 
 /**
-*
-*/
-public delete(uri: string): void;
-
-/**
-*
-*/
+ * Save changes to a file with a given name.
+ */
 public update (uri: string): void;
 ```
 
@@ -71,21 +68,21 @@ The account manager (tentatively) exposes the following functionality (to the GU
 
 ```ts
 /**
-* Allows the a user to gain access to his/her GitHub account.
-*/
+ * Allows the a user to gain access to his/her GitHub account.
+ */
 public login(username: string, password: string): void;
 ```
 
 and the following (to the Persistence Layer):
 ```ts
 /**
-* Commit and push local changes to repository.
-*/
+ * Commit and push local changes to repository.
+ */
 public push(data: GitData): void;
 
 /**
-* Pull changes from the remote repository.
-*/
+ * Pull changes from the remote repository.
+ */
 public pull(data: GitData): void;
 ```
 
