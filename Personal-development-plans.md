@@ -63,10 +63,12 @@ communication, ... . This seems like a nice, long list, but I want to stress tha
 is fairly low. Therefore, this semester seems like the ideal chance for me to use all this theory and use it
 in practice.
 To make sure the communication between the different sub-teams runs smoothly, I will try to accomplish following intends:
-• Communicate as fast possible when someone requests it. This requires me to continuously check
+
+* Communicate as fast possible when someone requests it. This requires me to continuously check
 communication channels (e.g. Slack, e-mail, but also real life). This is something I already do. But
 it also requires me to give a response as fast as possible. This is an aspect I can improve.
-• Motivate team members. It is each team member’s own responsibility to deliver enough work.
+
+* Motivate team members. It is each team member’s own responsibility to deliver enough work.
 However I believe a good team leader should definitely try to motivate the whole team as much
 as possible (e.g. by praising the members that deliver good work, being enthusiastic about the
 project myself, ...). I should also alert a student when he/she is not delivering enough work. But
