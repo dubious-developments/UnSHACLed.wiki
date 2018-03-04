@@ -8,6 +8,16 @@ This page contains for each release the following items:
 
 This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.1).
 
-The app can accessed at [http://193.190.127.184/](http://193.190.127.184/). The release referenced above also contains build instructions, should they be desired.
+The app can accessed at [http://193.190.127.184/](http://193.190.127.184/). Should these be desired, the release referenced above also contains build instructions.
 
-As stated in the release, this release features basic setup for the rest of the application, which contains both a functional model and the skeleton of a GUI.
+This release features a basic setup, which contains both a functional model and the skeleton of a GUI. Specifically, the model provides the following functionality:
+
+* Register observers and notify these observers of any changes to the model data (upon the completion of a task).
+* Change the model state by setting components; any changes are added to a change buffer, which is used to notify observers.
+* Schedule tasks for execution and execute these tasks in a FIFO manner.
+
+While it has been implemented, as of yet none of the model's functionality actually impacts what the user can do. Later on, interactions between users and the graphical user interface will percolate throughout the architecture, involving functionality offered by the model, the persistence layer, etc. but for now, interaction is limited to the GUI component alone. Functionality offered by the GUI is the following:
+
+* A zoom slider which can be moved, but otherwise does not have any use as of yet.
+* A side menu which can be toggled in the upper left corner of the screen, containing a few mock building blocks.
+* Four buttons (Import Project, Save Project, Import Graph, Save Graph) which can all be clicked, but only Import Graph is yet partially implemented and causes a file picker to pop up, limiting the available extension types to .n3, .rdf, and .ttl, which are the only graph formats we support. 
