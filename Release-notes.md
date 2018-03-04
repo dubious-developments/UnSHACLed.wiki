@@ -10,7 +10,7 @@ This release can be found [here](https://github.com/dubious-developments/UnSHACL
 
 The app can accessed at [http://193.190.127.184/](http://193.190.127.184/). Should these be desired, the release referenced above also contains build instructions.
 
-This release features a basic setup, which contains both a functional model and the skeleton of a GUI. Specifically, the model provides the following functionality:
+The current release features a basic setup, which contains both a functional model and the skeleton of a GUI. Specifically, the model provides the following functionality:
 
 * Register observers and notify these observers of any changes to the model data (upon the completion of a task).
 * Change the model state by setting components; any changes are added to a change buffer, which is used to notify observers.
