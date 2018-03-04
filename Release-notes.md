@@ -20,4 +20,4 @@ While it has been implemented, as of yet none of the model's functionality actua
 
 * A zoom slider which can be moved, but otherwise does not have any use as of yet.
 * A side menu which can be toggled in the upper left corner of the screen, containing a few mock building blocks.
-* Four buttons (Import Project, Save Project, Import Graph, Save Graph) which can all be clicked, but only Import Graph is yet partially implemented and causes a file picker to pop up, limiting the available extension types to .n3, .rdf, and .ttl, which are the only graph formats we support. 
+* Four buttons (Import Project, Save Project, Import Graph, Save Graph) which can all be clicked, but only Import Graph is already partially implemented and causes a file picker to pop up, limiting the available extension types to .n3, .rdf, and .ttl, which are the only graph formats we support. 
