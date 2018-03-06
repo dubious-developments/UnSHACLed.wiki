@@ -88,3 +88,9 @@ I want to end this document by addressing the reader (probably my fellow team me
 teachers of this course). I am always open for feedback, even for the smallest detail. If I made a decision
 you think was not correct or communicated wrongly, let me know, even if it is only a small issue. This
 way I can improve myself as much as possible
+
+## Jonas Baes
+
+* **Improve software development skills** During my complete study trajectory most projects I have worked on were quite small in scope, and typically you'd need to follow a 'fixed' path. This course is much broader in scope, and will both allow me to use software I've never used before as well as programming in an environment that resembles a real company. In general I have very few experience with JavaScript (our main language), and other front-end languages, so I hope to gain some experience. Because the project is quite big not only general development skills will be needed, but also creative problem solving will play an important part. After the course I hope to have shown improvement in both aspects.
+
+* **Planning skills** As we strive for agile development, deadlines and sprints are very important. In the past I've had the tendency to postpone tasks quite a lot. So for this project I strive to finish tasks early and not near the deadline. Apart from finishing early, communication is key for this, which will also be a main focusing point for myself. 
