@@ -1,0 +1,18 @@
+# Purpose
+This document details our testing approach. It's aim is to create a shared understanding of the approach and tools we are going to use with respect to testing. 
+
+# Guiding Principles
+The main principle of our testing strategy is shared responsibility. As everybody is going to write code at some point, it's important everybody not only writes testable code but also writes test for them. All types of tests (unit, integration, acceptance, regression, performance) should be automated. Manual testing will of course also play an important role in that your tests can not cover every possibility, and it will allow programmers to come up with new tests and improve their work. 
+
+In order not to fall behind on testing, tests should be implemented as soon as possible, which would make implementing new stuff easier without 'breaking' previously written code. Apart from testing as early as possible, it also needs to be done as often as possible, in order to find as much defects before continuing development. In general, the test cases and testing code should have the same priority as 'normal' code. This is summarized down below. 
+
+* Shared Responsibility
+* Test Automation
+* Test Often and Early
+
+# Quality and Test Objectives
+| Attribute     | Description   | Measure and Target  | Priority |
+| ------------- |:-------------:| -------------------:| --------:|
+| **Correctness**     | All implemented features and functions work as intended. | 100% completion of all features. |               Very High |          |
+| **Integrity**     | Prevent unauthorized access, protect privacy of entered data, prevent information loss     |   All access will be via HTTPS over a secured connection.   | Very High |
+| **Maintainability** | How easy it is to add features, release changes or repair defects. |                  | Very High |
