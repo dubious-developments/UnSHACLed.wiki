@@ -15,4 +15,4 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 | ------------- |:-------------:| -------------------:| --------:|
 | **Correctness**     | All implemented features and functions work as intended. | 100% completion of all features. |               Very High |          |
 | **Integrity**     | Prevent unauthorized access, protect privacy of entered data, prevent information loss     |   All access will be via HTTPS over a secured connection.   | Very High |
-| **Maintainability** | How easy it is to add features, release changes or repair defects. |                  | Very High |
+| **Maintainability** | How easy it is to add features, release changes or repair defects. |        | Very High | |**Availability** | Percentage of planned-up time that the system should be operational. | 99.99% availability of web application | High |
