@@ -15,4 +15,18 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 | ------------- |:-------------:| -------------------:| --------:|
 | **Correctness**     | All implemented features and functions work as intended. | 100% completion of all features. |               Very High |          |
 | **Integrity**     | Prevent unauthorized access, protect privacy of entered data, prevent information loss     |   All access will be via HTTPS over a secured connection.   | Very High |
-| **Maintainability** | How easy it is to add features, release changes or repair defects. |        | Very High | |**Availability** | Percentage of planned-up time that the system should be operational. | 99.99% availability of web application | High |
+| **Maintainability** | How easy it is to add features, release changes or repair defects. |  Code Duplication < 7% *** Unit Test Coverage > 80% *** Method Length < 20 lines | Very High | 
+|**Availability** | Percentage of planned-up time that the system should be operational. | 99.99% availability of web application | High |
+|**Performance**| Expected performance of a general user request | Response Time < 200ms | High |
+
+# Test Scope
+
+# Test Approach
+## Test Types
+| **Type**     | **Definition**   | **Tools**  | **Execution/Timing** |
+| ------------ |:----------------:| ----------:| --------------------:|
+| **Unit** | Testing that verifies the implementation of software elements in isolation. | Framework: JasmineJS -- Runner: KarmaJS | Upon implementing new methods. |
+| **Integration/Functional** |  Testing an integrated hardware and software system to verify that the system meets required functionality. | Selenium Webdriver | Upon implementing new functionalities. |
+| **Acceptance** | Testing based on acceptance criteria to enable the customer to determine whether or not to accept the system. | User Acceptance Testing | In week 7 and 9 (more on this later) |
+| **Performance** | Testing confirm that the system meets required performance. | 
+
