@@ -41,11 +41,6 @@ public insert (module: Module): void;
  * Open a file with the given name.
  */
 public find (module: Module): void;
-
-/**
- * Save changes to a file with a given name.
- */
-public update (module: Module): void;
 ```
 
 ## Layout system
