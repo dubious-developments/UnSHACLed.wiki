@@ -122,5 +122,5 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li>User selects graph from drop down menu.<li>.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
