@@ -30,3 +30,9 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 | **Acceptance** | Testing based on acceptance criteria to enable the customer to determine whether or not to accept the system. | User Acceptance Testing | In week 7 and 9 (more on this later) |
 | **Performance** | Testing confirm that the system meets required performance. | 
 
+# Functional Tests
+
+## Sprint 1
+## Sprint 2
+
+
