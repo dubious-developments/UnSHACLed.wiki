@@ -35,17 +35,17 @@ The persistence layer exposes the following functionality:
 /**
  * Create a new file with the given name.
  */
-public insert (uri: string): void;
+public insert (module: Module): void;
 
 /**
  * Open a file with the given name.
  */
-public find (uri: string): void;
+public find (module: Module): void;
 
 /**
  * Save changes to a file with a given name.
  */
-public update (uri: string): void;
+public update (module: Module): void;
 ```
 
 ## Layout system
