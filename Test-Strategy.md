@@ -38,79 +38,79 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 * **Display information about app**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Display contact information**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Link to github repository**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Link to latest release notes**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Login without authentication/authorization**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Logout without authentication/authorization**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Filter building blocks**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Drag nodes**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Import graph**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
 
 * **Save graph**
 
 | ------------ |:----------------:|
-| **Preconditions** |  |
-| **Postconditions** |  |
-| **Normal flow** | |
-| **Alternative flows** | | 
+| **Preconditions** | -- |
+| **Postconditions** | -- |
+| **Normal flow** | -- |
+| **Alternative flows** | -- | 
