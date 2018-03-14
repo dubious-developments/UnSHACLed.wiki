@@ -41,34 +41,34 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 | ------------ |:----------------|
 | **Preconditions** | None |
 | **Postconditions** | Information is displayed |
-| **Normal flow** | <ul><li>1. User clicks on "About".</li><li>2. User sees information about app.</li></ul> |
+| **Normal flow** | <ol><li>User clicks on "About".</li><li>User sees information about app.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Display contact information**
 
 | Description | Display contact information |
 | ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| **Preconditions** | None |
+| **Postconditions** | Contact information is displayed |
+| **Normal flow** | <ol><li>User clicks on "Contact".</li><li>User sees contact information</li></ol>  |
 | **Alternative flows** | -- | 
 
-* **Link to github repository**
+* **Link to gitHub repository**
 
-| Description | Link to github repository |
+| Description | Link to UnSHACLed GitHub repository |
 | ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| **Preconditions** | None |
+| **Postconditions** | User has been referred to UnSHACLed Github repository. |
+| **Normal flow** | <ol><li>User clicks on GitHub logo.</li><li>User is referred to UnSHACLed GitHub repository.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Link to latest release notes**
 
 | Description | Link to latest release notes |
 | ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| **Preconditions** | None |
+| **Postconditions** | User has been referred to latest release notes. |
+| **Normal flow** | <ol><li>User clicks on release button (button that indicates the latest release version).</li><li>User is referred to latest release notes.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Login without authentication/authorization**
