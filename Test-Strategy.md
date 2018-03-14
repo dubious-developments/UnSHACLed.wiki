@@ -35,4 +35,15 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 ## Sprint 1
 ## Sprint 2
 
+* ** Display information about app **
+* ** Display contact information **
+* ** Link to github repository **
+* ** Link to latest release notes **
+* ** Login without authentication/authorization **
+* ** Search building blocks **
+* ** Drag nodes **
+* ** Logout without authentication/authorization **
+* ** Import graph **
+* ** Save graph **
+
 
