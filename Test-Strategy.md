@@ -37,14 +37,16 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Display information about app**
 
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| Description | Display information about app |
+| ------------ |:----------------|
+| **Preconditions** | None |
+| **Postconditions** | Information is displayed |
+| **Normal flow** | <ul><li>1. User clicks on "About".</li><li>2. User sees information about app.</li></ul> |
 | **Alternative flows** | -- | 
 
 * **Display contact information**
 
+| Description | Display contact information |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -53,6 +55,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Link to github repository**
 
+| Description | Link to github repository |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -61,6 +64,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Link to latest release notes**
 
+| Description | Link to latest release notes |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -69,6 +73,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Login without authentication/authorization**
 
+| Description | Login without authentication/authorization |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -77,6 +82,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Logout without authentication/authorization**
 
+| Description | Logout without authentication/authorization |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -85,6 +91,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Filter building blocks**
 
+| Description | Filter building blocks |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -93,6 +100,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Drag nodes**
 
+| Description | Drag nodes |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -101,6 +109,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Import graph**
 
+| Description | Import graph |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
@@ -109,6 +118,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 
 * **Save graph**
 
+| Description | Save graph |
 | ------------ |:----------------:|
 | **Preconditions** | -- |
 | **Postconditions** | -- |
