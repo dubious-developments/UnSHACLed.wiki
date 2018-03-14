@@ -47,7 +47,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 * **Display contact information**
 
 | Description | Display contact information |
-| ------------ |:----------------:|
+| ------------ |:----------------|
 | **Preconditions** | None |
 | **Postconditions** | Contact information is displayed |
 | **Normal flow** | <ol><li>User clicks on "Contact".</li><li>User sees contact information</li></ol>  |
@@ -56,7 +56,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 * **Link to gitHub repository**
 
 | Description | Link to UnSHACLed GitHub repository |
-| ------------ |:----------------:|
+| ------------ |:----------------|
 | **Preconditions** | None |
 | **Postconditions** | User has been referred to UnSHACLed Github repository. |
 | **Normal flow** | <ol><li>User clicks on GitHub logo.</li><li>User is referred to UnSHACLed GitHub repository.</li></ol> |
@@ -65,7 +65,7 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 * **Link to latest release notes**
 
 | Description | Link to latest release notes |
-| ------------ |:----------------:|
+| ------------ |:----------------|
 | **Preconditions** | None |
 | **Postconditions** | User has been referred to latest release notes. |
 | **Normal flow** | <ol><li>User clicks on release button (button that indicates the latest release version).</li><li>User is referred to latest release notes.</li></ol> |
@@ -74,53 +74,53 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 * **Login without authentication/authorization**
 
 | Description | Login without authentication/authorization |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
-| **Alternative flows** | -- | 
+| ------------ |:----------------|
+| **Preconditions** | None |
+| **Postconditions** | User is "logged in", i.e. has loaded the visual editor. |
+| **Normal flow** | <ol><li>User clicks on UnSHACLed symbol.</li><li>User sees login page.</li><li>User fills in random login information</li><li>User clicks on "Login".</li><li>User is "logged in".</li></ol> |
+| **Alternative flows** | <ol><li>User clicks on UnSHACLed symbol.</li><li>User sees login page.</li><li>User forgets to fill in a field </li><li>User clicks on "Login".</li><li>An error message is displayed for the corresponding field.</li></ol> | 
 
 * **Logout without authentication/authorization**
 
 | Description | Logout without authentication/authorization |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | User is "logged out".  |
+| **Normal flow** | <ol><li>User clicks on "Logout".</li><li>User sees login page.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Filter building blocks**
 
 | Description | Filter building blocks |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Building blocks have been filtered according to search string. |
+| **Normal flow** | <ol><li>Enters a search string in search bar.</li><li>Building blocks are filtered according to search string, i.e. user sees filtered results.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Drag nodes**
 
 | Description | Drag nodes |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Node has been dragged. |
+| **Normal flow** | <ol><li>User clicks on a node</li><li>User drags this node.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Import graph**
 
 | Description | Import graph |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
-| **Alternative flows** | -- | 
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been imported (and displayed). |
+| **Normal flow** | <ol><li>User clicks on "Import Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and its contents are displayed as connected nodes.</li></ol> |
+| **Alternative flows** | <ol><li>User clicks on "Import Graph".</li><li>A file picker pops up.</li><li>User selects a file containing faulty RDF.</li><li>An error is displayed.</li></ol> | 
 
 * **Save graph**
 
 | Description | Save graph |
-| ------------ |:----------------:|
-| **Preconditions** | -- |
-| **Postconditions** | -- |
-| **Normal flow** | -- |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li>User selects graph from drop down menu.<li>.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
