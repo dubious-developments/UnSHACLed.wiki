@@ -51,7 +51,12 @@ GitHub allows us to use a subset of these features, but we'll use them all.
 
 ## Tools
 
-We'll use regular (open-source) GitHub repositories with Travis CI and AppVeyor CI. Coveralls looks good for code coverage.
+We use the following set of tools:
+  * Regular (open-source) GitHub repositories.
+  * Travis CI and AppVeyor CI for testing our software.
+  * Codacy for automated code reviews.
+  * GitHub pages for hosting release candidates and pull request builds.
+  * Dubious Spongebot deploys builds to GitHub pages and comments on pull requests with a URL to the deployed build and the coverage report for that build.
 
 ## Why not X?
 
