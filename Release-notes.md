@@ -30,6 +30,21 @@ The app (in its released version) can still be accessed at [http://193.190.127.1
 
 The current release features a much improved GUI with the following functionality:
 
-*
-*
-*
+* On the main page
+  * A link to an "About" page. As of yet, this "About" page contains only placeholder text.
+  * A link to a "Contact" page. As of yet, this "Contact" page does not contain any actual contact information.
+  * A link to [the UnSHACLed repository](https://github.com/dubious-developments/UnSHACLed).
+  * A link to these release notes.
+  * A link to the main page.
+  * A "Sign-up" button, which does not work yet.
+  * A "Login" button, which redirects the user to the login page.
+* On the login page
+  * Again, a "Login" button and a "Sign-up" button. The "Login" button redirects the user to the visual editor, given that he/she has filled in something in both the "Username and Password" fields. The "Sign-up" button has the same functionality as before. 
+  * "Username" and "Password" fields, which both do not support actual authentication and authorization yet and display messages to that effect.
+* On the visual editor page
+  * 
+
+
+
+
+
