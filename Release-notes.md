@@ -21,3 +21,15 @@ While it has been implemented, as of yet none of the model's functionality actua
 * A zoom slider which can be moved, but otherwise does not have any use as of yet.
 * A side menu which can be toggled in the upper left corner of the screen, containing a few mock building blocks.
 * Four buttons (Import Project, Save Project, Import Graph, Save Graph) which can all be clicked, but only Import Graph is already partially implemented and causes a file picker to pop up, limiting the available extension types to .n3, .rdf, and .ttl, which are the only graph formats we support. 
+
+## Release 0.2
+
+This release can be found here.
+
+The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/). And should these be desired, the release referenced above also contains build instructions. It is also worth noting that we now have 'nightly' builds set up, which contains whatever is currently merged into the master branch of [the UnSHACLed repository](https://github.com/dubious-developments/UnSHACLed). This version can be found at [http://193.190.127.184:8800](http://193.190.127.184:8800). At the time of this release, the app and the 'nightly' build of the app will of course coincide.
+
+The current release features a much improved GUI with the following functionality:
+
+*
+*
+*
