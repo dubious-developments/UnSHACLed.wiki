@@ -24,7 +24,7 @@ While it has been implemented, as of yet none of the model's functionality actua
 
 ## Release 0.2
 
-This release can be found here.
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.2).
 
 The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/). And should these be desired, the release referenced above also contains build instructions. It is also worth noting that we now have 'nightly' builds set up, which contains whatever is currently merged into the master branch of [the UnSHACLed repository](https://github.com/dubious-developments/UnSHACLed). This version can be found at [http://193.190.127.184:8800](http://193.190.127.184:8800). At the time of this release, the app and the 'nightly' build of the app will of course coincide.
 
