@@ -42,7 +42,15 @@ The current release features a much improved GUI with the following functionalit
   * Again, a "Login" button and a "Sign-up" button. The "Login" button redirects the user to the visual editor, given that he/she has filled in something in both the "Username and Password" fields. The "Sign-up" button has the same functionality as before. 
   * "Username" and "Password" fields, which both do not support actual authentication and authorization yet and display messages to that effect.
 * On the visual editor page
-  * 
+  * The same four buttons as in the previous release are displayed at the top, with the same functionality. Additionally, there are buttons linking to [the UnSHACLed repository](https://github.com/dubious-developments/UnSHACLed) and to these release notes, as well as a "Logout" button which returns the user to the login page.
+  * The side menu containing the mock building blocks no longer has to be toggled and also features a search bar, allowing the user to easily filter the building blocks based on a search string.
+  * An drop down menu just above the side menu, allowing the user to switch between the building blocks and a mock project structure.
+  * A canvas containing two connected nodes, which can be dragged either individually or together.
+
+The model functionality has remained unchanged since the last release.
+While not yet integrated with the GUI (this should be happening very soon), a big addition to this release is the persistence layer, which now fully provides functionality for loading from and saving to files containing RDF code in four different formats: Tutrle, N-Quads, N-Triples, and TriG. The functionality of the persistence layer can be understood in terms of these two functions (this is further illustrated [here]()):
+
+
 
 
 
