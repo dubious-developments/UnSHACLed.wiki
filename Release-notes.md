@@ -51,14 +51,14 @@ The model functionality has remained unchanged since the last release.
 
 While not yet integrated with the GUI (this should be happening very soon), a big addition to this release is the persistence layer, which now fully provides functionality for loading from and saving to files containing RDF code in four different formats: Tutrle, N-Quads, N-Triples, and TriG. The functionality of the persistence layer is best understood in terms of these two functions (here explained in terms of graphs, but this can be extended to any sort of file content):
 
-* Loading a file into the Model
+* Loading a file as a Graph into the Model
   1. find(module) is called by the GUI with module being an object of type Module containing three parts: a type which indicates the ModelComponent type under to which the component must be mapped in the Model; a name which functions as identifier when one wants to retrieve the specific graph from the Component of which it is a part; and a target, which is the Blob representing the file chosen by the user.
   2. readFromFile(module, save) is called by the Data Access Object on the IOFacilitator. Here, save is a callback 
 containing the actual task of saving the loaded data to the Model.
   3. The FileReader API is used to read the contents of the Blob.
   4. The contents of the file are parsed by the GraphParser using the N3.js library.
   5. The parsed Graph object is stored into a Component, which is then stored into the model using the callback provided in step 2 (which contains calls to the Model's schedule(task) and processTask() functions).
-* Saving a graph to a file from the Model
+* Saving a Graph to a file from the Model
   1. insert(module) is called by the GUI with the module being the same as previously described. However, this time the target will contain an empty Blob, containing only the correct Mime type.
   2. schedule(task) and processTask() are called to retrieve the correct Component from the Model, from which then the Graph can be retrieved using the identifier from the Module.
   3. writeToFile(module, data) is called by the Data Access Object on the IOFacilitator. Here, data is the Graph retrieved from the Model in the previous step.
