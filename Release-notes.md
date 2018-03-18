@@ -48,7 +48,8 @@ The current release features a much improved GUI with the following functionalit
   * A canvas containing two connected nodes, which can be dragged either individually or together.
 
 The model functionality has remained unchanged since the last release.
-While not yet integrated with the GUI (this should be happening very soon), a big addition to this release is the persistence layer, which now fully provides functionality for loading from and saving to files containing RDF code in four different formats: Tutrle, N-Quads, N-Triples, and TriG. The functionality of the persistence layer can be understood in terms of these two functions (here explained in terms of graphs, but this can be extended to any sort of file contents):
+
+While not yet integrated with the GUI (this should be happening very soon), a big addition to this release is the persistence layer, which now fully provides functionality for loading from and saving to files containing RDF code in four different formats: Tutrle, N-Quads, N-Triples, and TriG. The functionality of the persistence layer can be understood in terms of these two functions (here explained in terms of graphs, but this can be extended to any sort of file content):
 
 * Loading a file into the Model
   1. find(module) is called by the GUI with module being an object of type Module containing three parts: a type which indicates the ModelComponent type under to which the component must be mapped in the Model; a name which functions as identifier when one wants to retrieve the specific graph from the Component of which it is a part; and a target, which is the Blob representing the file chosen by the user.
@@ -60,7 +61,10 @@ containing the actual task of saving the loaded data to the Model.
 * Saving a graph to a file from the Model
   1. insert(module) is called by the GUI with the module being the same as previously described. However, this time the target will contain an empty Blob, containing only the correct Mime type.
   2. schedule(task) and processTask() are called to retrieve the correct Component from the Model, from which then the Graph can be retrieved using the identifier from the Module.
-  3.
+  3. writeToFile(module, data) is called by the Data Access Object on the IOFacilitator. Here, data is the Graph retrieved from the Model in the previous step.
+  4. The Graph object is serialized by the GraphParser to a string containing its encoded representation using the N3.js library.
+  5. The string representation is saved to a file using the FileSaver API. 
+  
 
 
 
