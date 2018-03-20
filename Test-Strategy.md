@@ -20,6 +20,9 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 |**Performance**| Expected performance of a general user request | Response Time < 200ms | High |
 
 # Test Scope
+This section specifies what is in the scope for the tests, based on the scope of the project.
+## In Scope
+Basically, as our project is a client-side web based application, almost the entiri
 
 # Test Approach
 ## Test Types
