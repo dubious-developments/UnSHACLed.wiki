@@ -22,16 +22,26 @@ In order not to fall behind on testing, tests should be implemented as soon as p
 # Test Scope
 This section specifies what is in the scope for the tests, based on the scope of the project.
 ## In Scope
-Basically, as our project is a client-side web based application, almost the entiri
+As our entire project is a client-side web application, the whole front-end and all of it's functionalities should be tested. 
 
 # Test Approach
 ## Test Types
+This section describes the different test types and the tools used to execute them. A build will fail if one of the tests fails.
+
+### Unit Testing
+Unit tests are tests that verify the implementation of software elements in isolation. As TypeScript is our main language, we use JasmineJS as the framework and KarmaJS as the test runner. The unit tests are automatically run every time the project is built. Building will fail if a single unit test fails. 
+
+### End-to-end Testing
+End-to-end testing tests the application by automating front-e
+
+
+### Summary
 | **Type**     | **Definition**   | **Tools**  | **Execution/Timing** |
 | ------------ |:----------------:| ----------:| --------------------:|
 | **Unit** | Testing that verifies the implementation of software elements in isolation. | Framework: JasmineJS -- Runner: KarmaJS | Upon implementing new methods. |
-| **Integration/Functional** |  Testing an integrated hardware and software system to verify that the system meets required functionality. | Selenium Webdriver | Upon implementing new functionalities. |
+| **End-to-end** |  Testing an integrated hardware and software system to verify that the system meets required functionality. | Selenium Webdriver | Upon implementing new functionalities. |
 | **Acceptance** | Testing based on acceptance criteria to enable the customer to determine whether or not to accept the system. | User Acceptance Testing | In week 7 and 9 (more on this later) |
-| **Performance** | Testing confirm that the system meets required performance. | 
+| **Performance** | Testing to confirm that the system meets required performance. | JMeter | Upon implementing new functionalities. |
 
 # Functional Tests
 
