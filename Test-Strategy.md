@@ -171,7 +171,7 @@ End-to-end testing tests the application by automating front-e
 
 | Description | Undo last change |
 | ------------ |:----------------|
-| **Preconditions** | <ol><li>User is "logged in".</li><li>User has made a change to the graph structure (i.e. has created a new node or has changed the content of an existing node) since he/she has logged in that has not yet been undone.</li></ol>. |
+| **Preconditions** | <ol><li>User is "logged in".</li><li>User has made a change to the graph structure (i.e. has created a new node or has changed the content of an existing node) since he/she has logged in that has not yet been undone.</li></ol> |
 | **Postconditions** | The last change has been made undone. |
 | **Normal flow** | <ol><li>User clicks on the undo button (arrow pointing left).</li><li>The most recent change made to the graph structure is undone.</li></ol> |
 | **Alternative flows** | -- | 
@@ -180,7 +180,7 @@ End-to-end testing tests the application by automating front-e
 
 | Description | Redo last change |
 | ------------ |:----------------|
-| **Preconditions** | <ol><li>User is "logged in".</li><li>User has recently undone a change to the graph structure.</li></ol>. |
+| **Preconditions** | <ol><li>User is "logged in".</li><li>User has recently undone a change to the graph structure.</li></ol> |
 | **Postconditions** | The change that was most recently undone has been redone. |
 | **Normal flow** | <ol><li>User clicks on the redo button (arrow pointing right).</li><li>The change that was most recently undone is redone.</li></ol> |
 | **Alternative flows** | <ol><li>User makes another change to the graph structure.</li><li>User clicks on the redo button (arrow pointing right).</li><li>Nothing happens as the change was overwritten.</li></ol> | 
@@ -190,51 +190,60 @@ End-to-end testing tests the application by automating front-e
 | Description | Take snapshot |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | A new window has opened containing a snapshot of the graph structure. |
+| **Normal flow** | <ol><li>User clicks on the camera icon.</li><li>A new window has opened containing a snapshot of the graph structure.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Zoom in**
 
-| Description | Redo last change |
+| Description | Zoom in |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | The editor has zoomed in. |
+| **Normal flow** | <ol><li>User clicks on the zoom-in button.</li><li>The editor zooms in where the canvas was previously focused.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Zoom out**
 
-| Description | Redo last change |
+| Description | Zoom out |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | The editor has zoomed out. |
+| **Normal flow** | <ol><li>User clicks on the zoom-out button.</li><li>The editor zooms out where the canvas was previously focused.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Fullscreen**
 
-| Description | Redo last change |
+| Description | Fullscreen |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | The canvas view is zoomed out to contain the entire graph structure. |
+| **Normal flow** | <ol><li>User clicks on the fullscreen icon.</li><li>The editor zooms so that the view now encompasses the entire graph structure.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Detail**
 
-| Description | Redo last change |
+| Description | Detail |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | The canvas view has assumed its original depth. |
+| **Normal flow** | <ol><li>User clicks on the small screen icon.</li><li>The editor assumes the depth at which the user first entered the editor; i.e. its standard depth.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Create node by dragging building block**
 
-| Description | Redo last change |
+| Description | Create node by dragging building block |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | A new node of the respective type has been created. |
+| **Normal flow** | <ol><li>User clicks on a building block and keeps the mouse button pressed down.</li><li>User drags the building block onto the canvas.</li><li>User releases the mouse button.</li><li>An empty node of the type represented by the building block has been created on the canvas.</li></ol> |
+| **Alternative flows** | <ol><li>User clicks on a building block and keeps the mouse button pressed down.</li><li>User releases the building block before reaching the canvas.</li><li>No new node is created.</li></ol> | 
+
+* **Edit node field**
+
+| Description | Edit node field |
+| ------------ |:----------------|
+| **Preconditions** | <ol><li>User is "logged in".</li><li>At least one node is present on the canvas.</li></ol> |
+| **Postconditions** | A node field has been altered (for this sprint, altered is synonymous with emptied). |
+| **Normal flow** | <ol><li>User double clicks on a node field.</li><li>User types anything into the field.</li><li>User leaves the field.</li><li>The field is emptied.</li></ol> |
 | **Alternative flows** | -- | 
