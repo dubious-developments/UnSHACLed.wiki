@@ -149,43 +149,43 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Hide the sidebar** *
+* **Hide the sidebar**
 
 | Description | Hide the sidebar |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Postconditions** | The sidebar has been hidden |
+| **Normal flow** | <ol><li>User clicks on the sidebar icon.</li><li>The sidebar collapses.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Delete all changes** *
+* **Delete selected node**
 
-| Description | Delete all changes |
+| Description | Delete selected node |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
-| **Alternative flows** | -- | 
+| **Postconditions** | The selected node has been deleted. |
+| **Normal flow** | <ol><>User selects a node.</li><li>User clicks on the garbage can icon.</li><li>The selected node is deleted.</li></ol> |
+| **Alternative flows** | <ol><>User selects nothing.</li><li>User clicks on the garbage can icon.</li><li>Nothing happens.</li></ol> | 
 
-* **Undo last change** *
+* **Undo last change**
 
 | Description | Undo last change |
 | ------------ |:----------------|
-| **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Preconditions** | <ol><li>User is "logged in".</li><li>User has made a change to the graph structure (i.e. has created a new node or has changed the content of an existing node) since he/she has logged in that has not yet been undone.</li></ol>. |
+| **Postconditions** | The last change has been made undone. |
+| **Normal flow** | <ol><li>User clicks on the undo button (arrow pointing left).</li><li>The most recent change made to the graph structure is undone.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Redo last change** *
+* **Redo last change**
 
 | Description | Redo last change |
 | ------------ |:----------------|
-| **Preconditions** | User is "logged in". |
-| **Postconditions** | Graph has been downloaded as file. |
-| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
-| **Alternative flows** | -- | 
+| **Preconditions** | <ol><li>User is "logged in".</li><li>User has recently undone a change to the graph structure.</li></ol>. |
+| **Postconditions** | The change that was most recently undone has been redone. |
+| **Normal flow** | <ol><li>User clicks on the redo button (arrow pointing right).</li><li>The change that was most recently undone is redone.</li></ol> |
+| **Alternative flows** | <ol><li>User makes another change to the graph structure.</li><li>User clicks on the redo button (arrow pointing right).</li><li>Nothing happens as the change was overwritten.</li></ol> | 
 
-* **Take snapshot** *
+* **Take snapshot**
 
 | Description | Take snapshot |
 | ------------ |:----------------|
@@ -194,7 +194,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Zoom in** *
+* **Zoom in**
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -203,7 +203,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Zoom out** *
+* **Zoom out**
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -212,7 +212,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Fullscreen** *
+* **Fullscreen**
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -221,7 +221,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Detail** *
+* **Detail**
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -230,7 +230,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Create node by dragging building block** *
+* **Create node by dragging building block**
 
 | Description | Redo last change |
 | ------------ |:----------------|
