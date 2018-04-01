@@ -92,8 +92,8 @@ The Model now provides the following additional functionality:
 * Out-of-order execution of tasks
   * In contrast with the single-order processor, which executes tasks in the order in which they were scheduled, the out-of-order processor executes tasks based on their priority level, irrespective of scheduling order.
   * This processor uses the same techniques as superscalar out-of-order processors and state-of-the-art compilers such as LLVM and GCC to reason about instructions. Specifically, each task is represented as an instruction in a mutable variant of single static assignment (SSA) form. When an instruction is executed, that instruction is removed as a dependency from all dependent instructions. Instructions become eligible for execution when their dependency set becomes empty, i.e., all of their dependencies have been executed. This scheme is used in superscalar out-of-order processors to run multiple tasks at the same time. It is used here to prioritize tasks---data flow execution allows us to cherry-pick high-priority from the task queue, dependencies permitting.
-* Task merging
-  * By forcing every task to come with a read set and a write set, the out-of-order processor can generate dependency sets for every task which can then be used to merge tasks that can be processed successively.
-  * For this merging activity an InstructionMerger was written containing multiple task rewriters (responsible for rewriting tasks so that they can effectively be merged). This merger looks through all possible candidates to merge with a particular instruction, and if possible performs the merge operation.
+* Instruction merging
+  * By forcing every task to come with a read set and a write set, the out-of-order processor can generate dependency sets for every generated instruction which can then be used to merge instructions that can be processed successively.
+  * For this merging activity an InstructionMerger was written containing multiple task rewriters (responsible for rewriting tasks so that they can effectively be merged as instructions). This merger looks through all possible candidates to merge with a particular instruction, and if possible performs the merge operation.
 
 
