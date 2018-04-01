@@ -137,12 +137,102 @@ End-to-end testing tests the application by automating front-e
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | Graph has been imported (and displayed). |
-| **Normal flow** | <ol><li>User clicks on "Import Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and its contents are displayed as connected nodes.</li></ol> |
-| **Alternative flows** | <ol><li>User clicks on "Import Graph".</li><li>A file picker pops up.</li><li>User selects a file containing faulty RDF.</li><li>An error is displayed.</li></ol> | 
+| **Normal flow** | <ol><li>User clicks on "Import Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded.</li></ol> |
+| **Alternative flows** | -- | 
 
 * **Save graph**
 
 | Description | Save graph |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Hide the sidebar ** *
+
+| Description | Hide the sidebar |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Delete all changes ** *
+
+| Description | Delete all changes |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Undo last change ** *
+
+| Description | Undo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Redo last change ** *
+
+| Description | Redo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Take snapshot ** *
+
+| Description | Take snapshot |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Zoom in ** *
+
+| Description | Redo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Zoom out ** *
+
+| Description | Redo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Fullscreen ** *
+
+| Description | Redo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Detail ** *
+
+| Description | Redo last change |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Graph has been downloaded as file. |
+| **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
+| **Alternative flows** | -- | 
+
+* ** Create node by dragging building block ** *
+
+| Description | Redo last change |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | Graph has been downloaded as file. |
