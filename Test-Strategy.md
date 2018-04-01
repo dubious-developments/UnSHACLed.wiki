@@ -122,14 +122,14 @@ End-to-end testing tests the application by automating front-e
 
 ## Sprint 3
 
-* display information about app
-* display contact information
-* link to UnSHACLed GitHub repository
-* link to latest release notes
-* login without authentication/authorization
-* logout without authentication/authorization
-* filter building blocks
-* drag nodes
+* Display information about app
+* Display contact information
+* Link to UnSHACLed GitHub repository
+* Link to latest release notes
+* Login without authentication/authorization
+* Logout without authentication/authorization
+* Filter building blocks
+* Drag nodes
 
 * **Import graph**
 
