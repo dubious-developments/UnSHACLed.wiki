@@ -76,7 +76,12 @@ The current release features an improved GUI and Model.
 Specifically for the GUI, the following additions were made:
 
 * On the main page
-  *
-
+  * Nothing has changed on the main page except that the version number has changed from v0.1 to v0.3.
+* On the login page
+  * Nothing has changed on the login page.
+* On the visual editor page
+  * The visual editor page contains all the same buttons at the top as in the previous release. Additionally, a button was added to show or hide the sidebar; a garbage bin was added which deletes all changes; undo and redo buttons were added which respectively undo and redo the last change; a button as was added to take a snapshot of the current canvas, opening a new window containing the snapshot; zoom-in and zoom-out buttons were added with the expected functionality; a button was added that zooms out to contain the entire visualized graph structure; lastly, a button was added that refocuses when the view was zoomed out using the previous button. 
+  * In the sidebar, all the mock building blocks of the last release have been made operational, meaning that they can be dragged onto the canvas, where they will materialize and where they can subsequently be edited. The editing functionality as of yet does not accomplish anything concrete. One can merely type in the boxes, but this text is not actually stored.
+  * On the canvas a mock constraint graph structure has been visualized according to the Ouroboros visual notation, with arrows linking nodes to one another. Each of the blocks can be collapsed, as well as enlarged and dragged, either individually or together with other such blocks. The arrows will be automatically re-positioned.
 
 
