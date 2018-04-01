@@ -122,7 +122,16 @@ End-to-end testing tests the application by automating front-e
 
 ## Sprint 3
 
-**Same as last sprint**: display information about app, display contact information, link to UnSHACLed GitHub repository, link to latest release notes, login without authentication/authorization, logout without authentication/authorization, filter building blocks, drag nodes
+**Same as last sprint**: 
+
+* display information about app
+* display contact information
+* link to UnSHACLed GitHub repository
+* link to latest release notes
+* login without authentication/authorization
+* logout without authentication/authorization
+* filter building blocks
+* drag nodes
 
 * **Import graph**
 
