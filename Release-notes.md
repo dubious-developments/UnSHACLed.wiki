@@ -67,7 +67,7 @@ containing the actual task of saving the loaded data to the Model.
   
 ## Release 0.3
 
-This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.2).
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.3).
 
 The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
 
