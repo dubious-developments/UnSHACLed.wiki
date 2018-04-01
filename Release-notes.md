@@ -65,9 +65,18 @@ containing the actual task of saving the loaded data to the Model.
   4. The Graph object is serialized by the GraphParser to a string containing its encoded representation using the N3.js library.
   5. The string representation is saved to a file using the FileSaver API. 
   
+## Release 0.3
 
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.2).
 
+The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
 
+The current release features an improved GUI and Model.
+
+Specifically for the GUI, the following additions were made:
+
+* On the main page
+  *
 
 
 
