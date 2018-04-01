@@ -164,8 +164,8 @@ End-to-end testing tests the application by automating front-e
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | The selected node has been deleted. |
-| **Normal flow** | <ol><>User selects a node.</li><li>User clicks on the garbage can icon.</li><li>The selected node is deleted.</li></ol> |
-| **Alternative flows** | <ol><>User selects nothing.</li><li>User clicks on the garbage can icon.</li><li>Nothing happens.</li></ol> | 
+| **Normal flow** | <ol><li>User selects a node.</li><li>User clicks on the garbage can icon.</li><li>The selected node is deleted.</li></ol> |
+| **Alternative flows** | <ol><li>User selects nothing.</li><li>User clicks on the garbage can icon.</li><li>Nothing happens.</li></ol> | 
 
 * **Undo last change**
 
