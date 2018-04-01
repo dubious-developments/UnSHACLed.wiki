@@ -149,7 +149,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Hide the sidebar ** *
+* **Hide the sidebar** *
 
 | Description | Hide the sidebar |
 | ------------ |:----------------|
@@ -158,7 +158,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Delete all changes ** *
+* **Delete all changes** *
 
 | Description | Delete all changes |
 | ------------ |:----------------|
@@ -167,7 +167,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Undo last change ** *
+* **Undo last change** *
 
 | Description | Undo last change |
 | ------------ |:----------------|
@@ -176,7 +176,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Redo last change ** *
+* **Redo last change** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -185,7 +185,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Take snapshot ** *
+* **Take snapshot** *
 
 | Description | Take snapshot |
 | ------------ |:----------------|
@@ -194,7 +194,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Zoom in ** *
+* **Zoom in** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -203,7 +203,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Zoom out ** *
+* **Zoom out** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -212,7 +212,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Fullscreen ** *
+* **Fullscreen** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -221,7 +221,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Detail ** *
+* **Detail** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
@@ -230,7 +230,7 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Save Graph".</li><li>User selects graph from drop down menu.</li><li>User clicks save.</li><li>The file containing the encoded graph is downloaded.</li></ol> |
 | **Alternative flows** | -- | 
 
-* ** Create node by dragging building block ** *
+* **Create node by dragging building block** *
 
 | Description | Redo last change |
 | ------------ |:----------------|
