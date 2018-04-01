@@ -122,8 +122,6 @@ End-to-end testing tests the application by automating front-e
 
 ## Sprint 3
 
-**Same as last sprint**: 
-
 * display information about app
 * display contact information
 * link to UnSHACLed GitHub repository
