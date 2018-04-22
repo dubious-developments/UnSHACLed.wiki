@@ -96,4 +96,10 @@ The Model now provides the following additional functionality:
   * By forcing every task to come with a read set and a write set, the out-of-order processor can generate dependency sets for every generated instruction which can then be used to merge instructions that can be processed successively.
   * For this merging activity an InstructionMerger was written containing multiple task rewriters (responsible for rewriting tasks so that they can effectively be merged as instructions). This merger looks through all possible candidates to merge with a particular instruction, and if possible performs the merge operation.
 
+## Release 0.4
 
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.4).
+
+The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
+
+The current release features an improved GUI.
