@@ -268,6 +268,7 @@ End-to-end testing tests the application by automating front-e
 * Zoom out
 * Fullscreen
 * Detail
+* Edit node field
 * **Import data graph**
 
 | Description | Import data graph |
