@@ -113,7 +113,7 @@ Specifically for the GUI, the following additions were made:
   * Nothing has changed on the login page.
 * On the visual editor page
   * The building blocks (components) in the sidebar to the left of the editor canvas have undergone some visual change, but are no longer operational. A button has been added that will be used in the future to load in templates.
-  * The previous "Import Graph" button has been replaced by two different buttons, one for loading in data graphs, one for loading in SHACL shapes graphs. When valid files are loaded using these buttons, they are parsed and also graphically displayed (in contrast with the previous release where they were only stored inside the model).
+  * The previous "Import Graph" button has been replaced by two different buttons, one for loading in data graphs, one for loading in SHACL shapes graphs. When valid files are loaded using these buttons, they are parsed and also graphically displayed (in contrast with the previous release where they were only stored inside the model). Important to note is that currently one must refocus the page to quickly snap the canvas to where the graphs are located.
   * There is now a "Conformance errors" button that is used to run the validation algorithm; when clicked, this button displays any violations there might have been found in the process.
 
 Conformance checking logic includes the following functionality:
