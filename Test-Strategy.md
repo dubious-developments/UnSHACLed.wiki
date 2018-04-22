@@ -285,3 +285,12 @@ End-to-end testing tests the application by automating front-e
 | **Postconditions** | Shapes graph has been imported and displayed. |
 | **Normal flow** | <ol><li>User clicks on "Import Shapes Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
 | **Alternative flows** | -- | 
+
+* **Check conformance errors**
+
+| Description | Check conformance errors |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | System has displayed a message containing active violations. |
+| **Normal flow** | <ol><li>User clicks on "Check conformance errors"</li><li>A message is displayed showing the active violations.</li></ol> |
+| **Alternative flows** | <ol><li>User clicks on "Check conformance errors"</li><li>A message is displayed showing "No conformance errors."</li></ol> | 
