@@ -102,4 +102,18 @@ This release can be found [here](https://github.com/dubious-developments/UnSHACL
 
 The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
 
-The current release features an improved GUI.
+The current release features an improved GUI and model, as well as conformance checking logic.
+
+Specifically for the GUI, the following additions were made:
+
+* On the main page
+  * The "About" page now contains an explanation of the Semantic Web, the UnSHACLed application (added value + features).
+  * The "Contact" page now contains a list with all the team members' names, including everyone's roles within the project and our respective email addresses.
+* On the login page
+  * Nothing has changed on the login page.
+* On the visual editor page
+  * The building blocks (components) in the sidebar to the left of the editor canvas have undergone some visual change, but are no longer operational. A button has been added that will be used in the future to load in templates.
+  * The previous "Import Graph" button has been replaced by two different buttons, one for loading in data graphs, one for loading in SHACL shapes graphs. When valid files are loaded using these buttons, they are parsed and also graphically displayed (in contrast with the previous release where they were only stored inside the model).
+  * There is now a "Conformance errors" button that is used to run the validation algorithm, and which displays any violations there might have been found in the process.
+
+Conformance checking logic includes the following functionality:
