@@ -107,7 +107,7 @@ The current release features an improved GUI and model, as well as conformance c
 Specifically for the GUI, the following additions were made:
 
 * On the main page
-  * The "About" page now contains an explanation of the Semantic Web, the UnSHACLed application (added value + features).
+  * The "About" page now contains explanations of the Semantic Web and the UnSHACLed application (added value + features).
   * The "Contact" page now contains a list with all the team members' names, including everyone's roles within the project and our respective email addresses.
 * On the login page
   * Nothing has changed on the login page.
