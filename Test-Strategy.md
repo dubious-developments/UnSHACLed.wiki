@@ -247,3 +247,25 @@ End-to-end testing tests the application by automating front-e
 | **Postconditions** | A node field has been altered (for this sprint, altered is synonymous with emptied). |
 | **Normal flow** | <ol><li>User double clicks on a node field.</li><li>User types anything into the field.</li><li>User leaves the field.</li><li>The field is emptied.</li></ol> |
 | **Alternative flows** | -- | 
+
+## Sprint 4
+
+* Display information about app
+* Display contact information
+* Link to UnSHACLed GitHub repository
+* Link to latest release notes
+* Login without authentication/authorization
+* Logout without authentication/authorization
+* Filter building blocks
+* Drag nodes
+* Import graph
+* Save graph
+* Hide the sidebar
+* Delete selected node
+* Undo last change
+* Redo last change
+* Take snapshot
+* Zoom in
+* Zoom out
+* Fullscreen
+* Detail
