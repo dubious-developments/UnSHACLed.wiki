@@ -278,13 +278,13 @@ End-to-end testing tests the application by automating front-e
 | **Normal flow** | <ol><li>User clicks on "Import Data Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
 | **Alternative flows** | -- | 
 
-* **Import shapes graph**
+* **Import SHACL graph**
 
-| Description | Import shapes graph |
+| Description | Import SHACL graph |
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | Shapes graph has been imported and displayed. |
-| **Normal flow** | <ol><li>User clicks on "Import Shapes Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
+| **Normal flow** | <ol><li>User clicks on "Import SHACL Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
 | **Alternative flows** | -- | 
 
 * **Check conformance errors**
