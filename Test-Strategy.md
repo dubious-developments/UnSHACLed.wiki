@@ -258,7 +258,6 @@ End-to-end testing tests the application by automating front-e
 * Logout without authentication/authorization
 * Filter building blocks
 * Drag nodes
-* Import graph
 * Save graph
 * Hide the sidebar
 * Delete selected node
@@ -269,3 +268,20 @@ End-to-end testing tests the application by automating front-e
 * Zoom out
 * Fullscreen
 * Detail
+* **Import data graph**
+
+| Description | Import data graph |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Data graph has been imported and displayed. |
+| **Normal flow** | <ol><li>User clicks on "Import Data Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
+| **Alternative flows** | -- | 
+
+* **Import shapes graph**
+
+| Description | Import shapes graph |
+| ------------ |:----------------|
+| **Preconditions** | User is "logged in". |
+| **Postconditions** | Shapes graph has been imported and displayed. |
+| **Normal flow** | <ol><li>User clicks on "Import Shapes Graph"</li><li>A file picker pops up.</li><li>User selects a file. </li><li>User opens the file.</li><li>The file is loaded and displayed.</li></ol> |
+| **Alternative flows** | -- | 
