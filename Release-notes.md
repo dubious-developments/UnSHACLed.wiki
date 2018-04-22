@@ -123,5 +123,5 @@ Conformance checking logic includes the following functionality:
 * SHACL Validator
   * Performs a validation operations on all currently loaded graphs and provides a validation report containing the results. The SHACL Validator performs an incremental merge based on graphs' recent changes to speed up consecutive validation operations.
 
-The model now enforced immutability on its graph components using time capsules, which offer an "immutable" (but not re-entrant) view of a mutable value by undoing/redoing the actions performed on that value.
+The model now enforces immutability on its graph components using time capsules, which offer an "immutable" (but not re-entrant) view of a mutable value by undoing/redoing the actions performed on that value.
 
