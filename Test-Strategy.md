@@ -293,5 +293,5 @@ End-to-end testing tests the application by automating front-e
 | ------------ |:----------------|
 | **Preconditions** | User is "logged in". |
 | **Postconditions** | A message has been displayed containing active violations. |
-| **Normal flow** | <ol><li>User clicks on "Check conformance errors" when a shapes graph and a non-conforming data graph have been loaded.</li><li>A message is displayed showing the active violations.</li></ol> |
-| **Alternative flows** | <ol><li><ol><li>User clicks on "Check conformance errors" when no shapes graphs have been loaded.</li><li>A message is displayed showing "No conformance errors."</li></ol></li><li><ol><li>User clicks on "Check conformance errors" when a shapes graph and a conforming data graph have been loaded.</li><li>A message is displayed showing "No conformance errors."</li></ol></li></ol> | 
+| **Normal flow** | <ol><li>User clicks on "Conformance errors" when a shapes graph and a non-conforming data graph have been loaded.</li><li>A message is displayed showing the active violations.</li></ol> |
+| **Alternative flows** | <ol><li><ol><li>User clicks on "Conformance errors" when no shapes graphs have been loaded.</li><li>A message is displayed showing "No conformance errors."</li></ol></li><li><ol><li>User clicks on "Conformance errors" when a shapes graph and a conforming data graph have been loaded.</li><li>A message is displayed showing "No conformance errors."</li></ol></li></ol> | 
