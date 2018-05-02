@@ -13,9 +13,9 @@ The easiest way to build the tests is to use the Makefile.
 
 ```bash
 # To download Selenium (plus some other dependencies).
-make nuget
+$ make nuget
 # To build the tests.
-make
+$ make
 ```
 
 ## Running the tests
@@ -25,15 +25,15 @@ To run the tests, just spell
 ```bash
 # Replace $OPTIONS with whatever you want
 # (or nothing at all to use the default configuration).
-./bin/Debug/selenium-tests.exe $OPTIONS
+$ ./bin/Debug/selenium-tests.exe $OPTIONS
 # Alternatively, there's a Makefile shortcut for this.
-make TEST_OPTIONS="$OPTIONS" run
+$ make TEST_OPTIONS="$OPTIONS" run
 ```
 
 If you're at all unsure about the options offered by the test runner, use the `-h`/`--help` option. The test runner will also suggest options if you get an option name (slightly) wrong.
 
 ```bash
-./bin/Debug/selenium-tests.exe --help
+$ ./bin/Debug/selenium-tests.exe --help
 ```
 
 ## Adding a test
