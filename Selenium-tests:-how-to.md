@@ -30,6 +30,12 @@ To run the tests, just spell
 make TEST_OPTIONS="$OPTIONS" run
 ```
 
+If you're at all unsure about the options offered by the test runner, use the `-h`/`--help` option. The test runner will also suggest options if you get an option name (slightly) wrong.
+
+```bash
+./bin/Debug/selenium-tests.exe --help
+```
+
 ## Adding a test
 
 To add a test, find a relevant test file in the `Tests` directory and define a new `TestCase` field. Add it to the `All` field, which specifies a list of all test cases in the file.
