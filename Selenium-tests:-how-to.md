@@ -1,0 +1,82 @@
+This is a practical guide for using and editing the Selenium tests.
+
+## Requirements
+
+The Selenium tests are coded in C#, so you'll need the following to build and run them:
+  * A .NET runtime implementation. Windows ships with a .NET runtime by default. For Linux and Mac OS X, I warmly recommend Mono. The [installation instructions](http://www.mono-project.com/download/stable/) should be pretty easy to follow.
+  * A C# compiler, an MSBuild-compatible build engine and a NuGet client. These are included in Visual Studio on Windows. On Debian-based systems, install the `mono-devel` package. I don't have much experience with compiling C# source code on Mac OS X, but the tools you need might be included in the default Mono package for Mac OS X.
+  * GNU Make (optional) for running the Makefile. You can also just copy relevant commands from the Makefile. Visual Studio users can just stay within the comfort of their IDE.
+
+## Building the tests
+
+The easiest way to build the tests is to use the Makefile.
+
+```bash
+# To download Selenium (plus some other dependencies).
+make nuget
+# To build the tests.
+make
+```
+
+## Running the tests
+
+To run the tests, just spell
+
+```bash
+# Replace $OPTIONS with whatever you want
+# (or nothing at all to use the default configuration).
+./bin/Debug/selenium-tests.exe $OPTIONS
+# Alternatively, there's a Makefile shortcut for this.
+make TEST_OPTIONS="$OPTIONS" run
+```
+
+## Adding a test
+
+To add a test, find a relevant test file in the `Tests` directory and define a new `TestCase` field. Add it to the `All` field, which specifies a list of all test cases in the file.
+
+If you can't find a relevant test file, create a new one. This entails the following steps:
+
+  1. Create a new file in the `Tests` directory and call it whatever you want.
+  2. Set the contents of the file to the following template:
+  ```csharp
+  using System.Collections.Generic;
+
+  namespace SeleniumTests.Tests
+  {
+      /// <summary>
+      /// Contains tests that are essentially just sanity checks.
+      /// </summary>
+      public static class SanityChecks
+      {
+          public static readonly TestCase CheckTitle =
+              new TestCase(
+                  "Page title must be right",
+                  (driver, log) =>
+                  {
+                      Assert.AreEqual(driver.Title, "UnSHACLed Editor");
+                  });
+
+          /// <summary>
+          /// A list of all sanity check tests.
+          /// </summary>
+          public static readonly IEnumerable<TestCase> All =
+              new TestCase[]
+          {
+              CheckTitle
+          };
+      }
+  }
+  ```
+  3. Update the `TestCases` field like so (`ExistingTests` is just whatever was already there).
+
+  ```csharp
+  private static readonly IEnumerable<TestCase> TestCases = ExistingTests.Concat(SanityChecks.All);
+  ```
+  4. If you're not using a full-fledged IDE like Visual Studio or MonoDevelop, you'll need to add the your new file to `SeleniumTests.csproj`. Replace `SanityChecks.cs` with whatever you called your test file:
+  ```
+  <ItemGroup>
+    ...
+    <Compile Include="Tests\OtherTests.cs" />
+    <Compile Include="Tests\SanityChecks.cs" /> <-- insert this line
+  </ItemGroup>
+  ```
