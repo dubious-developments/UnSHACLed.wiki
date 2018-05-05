@@ -4,7 +4,7 @@ This is a practical guide for using and editing the Selenium tests.
 
 The Selenium tests are coded in C#, so you'll need the following to build and run them:
   * A .NET runtime implementation. Windows ships with a .NET runtime by default. For Linux and Mac OS X, I warmly recommend Mono. The [installation instructions](http://www.mono-project.com/download/stable/) should be pretty easy to follow.
-  * A C# compiler, an MSBuild-compatible build engine and a NuGet client. These are included in Visual Studio on Windows. On Debian-based systems, install the `mono-devel` package. I don't have much experience with compiling C# source code on Mac OS X, but the tools you need might be included in the default Mono package for Mac OS X.
+  * A C# compiler, an MSBuild-compatible build engine and a NuGet client. These are included in Visual Studio on Windows. On Debian-based systems, install the `mono-devel` and `nuget` packages. On Mac OS X, install the `mono` and `nuget` Homebrew packages.
   * GNU Make (optional) for running the Makefile. You can also just copy relevant commands from the Makefile. Visual Studio users can just stay within the comfort of their IDE.
 
 ## Building the tests
