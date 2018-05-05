@@ -2,10 +2,30 @@ This is a practical guide for using and editing the Selenium tests.
 
 ## Requirements
 
-The Selenium tests are coded in C#, so you'll need the following to build and run them:
+The Selenium tests are coded in C#. You'll need the following to build and run them. The subsections below detail how to install these dependencies on Debian-based distributions and Mac OS X.
   * A .NET runtime implementation. Windows ships with a .NET runtime by default. For Linux and Mac OS X, I warmly recommend Mono. The [installation instructions](http://www.mono-project.com/download/stable/) should be pretty easy to follow.
-  * A C# compiler, an MSBuild-compatible build engine and a NuGet client. These are included in Visual Studio on Windows. On Debian-based systems, install the `mono-devel` and `nuget` packages. On Mac OS X, install the `mono` and `nuget` Homebrew packages.
+  * A C# compiler, an MSBuild-compatible build engine and a NuGet client. These are included in Visual Studio on Windows. On Debian-based systems, install the `mono-complete`, `mono-devel` and `nuget` packages. On Mac OS X, install the `mono` and `nuget` Homebrew packages.
   * GNU Make (optional) for running the Makefile. You can also just copy relevant commands from the Makefile. Visual Studio users can just stay within the comfort of their IDE.
+
+### Setup for Debian-based distros
+
+First, add the mono `apt` repository by following the [instructions here.](http://www.mono-project.com/download/stable/) The exact repository you need to add depends on your operating system version.
+
+Next, run the following commands.
+
+```bash
+$ sudo apt install mono-complete mono-devel nuget
+```
+
+That's it. You should be able to build the test runner now.
+
+### Setup for Mac OS X
+
+Run the following Homebrew commands. Don't have Homebrew? Follow [these super-simple instructions](https://brew.sh/).
+
+```bash
+brew update && brew install mono && brew install nuget
+```
 
 ## Building the tests
 
