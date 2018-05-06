@@ -148,5 +148,5 @@ Specifically for the GUI, the following additions were made:
    * A completion buffer was implemented to serialize completion of tasks.
    * A causal chained is now used for the prevention of infinite loops with the model observers.
 
-Note: There is a bug with the save button, the opened files are shown multiple times. The bug is found and fixed for the next release.
+Note: There is currently a problem with the save button: the opened files are shown multiple times. However, this bug had already been found and fixed and will be integrated into the next release.
 
