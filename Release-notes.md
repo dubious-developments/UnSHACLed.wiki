@@ -125,3 +125,26 @@ Conformance checking logic includes the following functionality:
 
 The model now enforces immutability on its graph components using time capsules, which offer an "immutable" (but not re-entrant) view of a mutable value by undoing/redoing the actions performed on that value.
 
+## Release 0.5
+
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v0.5).
+
+The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
+
+The current release features an improved GUI based on user tests and some important model changes.
+
+Specifically for the GUI, the following additions were made:
+
+* Regarding the UI:
+  * The navigation bar on top has been completely reorganized. This has still all of the previous functionality extended with some extra requests by possible end users.
+  * Extra shortcuts have been implemented to accelerate the workflow.
+  * Conformance is now visualized in graph as well, instead of just providing a button to get all conformance errors.
+  * The sidebar on the left has also been improved. The menu is now collapsible and shows a preview of the nodes when hovering the menu.
+  * We added a legend to make sure the user can understand easily what a node represents.
+  * Lots of other small improvements regarding user experience were made as well.
+
+
+* Regarding the model some additional improvements regarding immutability were made to fine tune our applications inner working:
+   * A completion buffer was implemented to serialize completion of tasks.
+   * A causal chained is now used for the prevention of infinite loops with the model observers.
+
