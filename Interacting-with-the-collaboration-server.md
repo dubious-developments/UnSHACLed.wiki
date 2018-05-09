@@ -1,0 +1,40 @@
+The collaboration server is designed to interconnect clients. Specifically, it serves the following use cases:
+  1. authenticating users,
+  2. negotiating locks on files, and
+  3. sending and receiving files from clients.
+
+To communicate with the server, clients can use a REST API. This guide discusses the functionality offered by the API and how to use it.
+
+## Authenticating users
+
+### Requesting a token
+
+Every time a user wants to sign in to the server, they should initially request a **token** from the server. Such a token uniquely identifies the user's session. Note that tokens are ephemeral. If a user signs out and then signs in again, they will receive a different token.
+
+A new token can be requested by performing the following request:
+
+```
+POST http://193.190.127.184:8042/auth/request-token
+```
+
+The response is a unique token as plain text.
+
+### Signing in
+
+A newly requested token is initially not associated with a user of our service. To make that association, send the user to the following URL via a browser window (possibly using a pop-up to avoid messing up the client-side application's internal state). Replace `{token}` with a token from the server.
+
+```
+GET http://193.190.127.184:8042/auth/auth/{token}
+```
+
+The server will then redirect the user to a GitHub authorization website. Upon consenting to granting UnSHACLed access to their GitHub account, the user will again be redirected to the collaboration server, which will associate the token with the user's GitHub account.
+
+### Checking if a token is authenticated
+
+To tell if a token is associated with a GitHub account, send the following request. Replace `{token}` with a token requested from the server.
+
+```
+GET http://193.190.127.184:8042/auth/is-authenticated/{token}
+```
+
+The response will be `true` if the token is associated with a GitHub account; otherwise, `false`.
