@@ -79,8 +79,20 @@ GET http://193.190.127.184:8042/user/repo-list/{token}
 
 ## File access
 
+### Reading a file
+
 To request a file as text from a repository, send a request to the URL below.
 
 ```
 GET http://193.190.127.184:8042/repo/file/{repo-owner}/{repo-name}/{token}/{file-name}
+```
+
+### Requesting a lock on a file
+
+Users can only edit a file if they have a lock on that file. Users can check if they have a lock, acquire the lock and release the locks using the following APIs, respectively.
+
+```
+GET http://193.190.127.184:8042/repo/has-lock/{owner}/{repoName}/{token}/{filePath}
+POST http://193.190.127.184:8042/repo/request-lock/{owner}/{repoName}/{token}/{filePath}
+POST http://193.190.127.184:8042/repo/relinquish-lock/{owner}/{repoName}/{token}/{filePath}
 ```
