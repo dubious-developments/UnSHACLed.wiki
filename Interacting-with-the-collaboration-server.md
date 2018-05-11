@@ -38,3 +38,11 @@ GET http://193.190.127.184:8042/auth/is-authenticated/{token}
 ```
 
 The response will be `true` if the token is associated with a GitHub account; otherwise, `false`.
+
+## Accessing information about users
+
+It is sometimes useful to get basic information about authenticated users. The collaboration server sports a number of APIs for this purpose.
+
+  * Querying a user's name: `GET http://193.190.127.184:8042/user/name/{token}`
+  * Querying a user's GitHub login name: `GET http://193.190.127.184:8042/user/login/{token}`
+  * Querying a user's email: `GET http://193.190.127.184:8042/email/login/{token}`
