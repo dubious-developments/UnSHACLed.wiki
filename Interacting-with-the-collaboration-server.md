@@ -45,4 +45,4 @@ It is sometimes useful to get basic information about authenticated users. The c
 
   * Querying a user's name: `GET http://193.190.127.184:8042/user/name/{token}`
   * Querying a user's GitHub login name: `GET http://193.190.127.184:8042/user/login/{token}`
-  * Querying a user's email: `GET http://193.190.127.184:8042/email/login/{token}`
+  * Querying a user's email: `GET http://193.190.127.184:8042/user/email/{token}`
