@@ -43,6 +43,36 @@ The response will be `true` if the token is associated with a GitHub account; ot
 
 It is sometimes useful to get basic information about authenticated users. The collaboration server sports a number of APIs for this purpose.
 
-  * Querying a user's name: `GET http://193.190.127.184:8042/user/name/{token}`
-  * Querying a user's GitHub login name: `GET http://193.190.127.184:8042/user/login/{token}`
-  * Querying a user's email: `GET http://193.190.127.184:8042/user/email/{token}`
+## Querying user's name
+
+Send a request to the URL below. The user's name is returned as a string.
+
+```
+GET http://193.190.127.184:8042/user/name/{token}
+```
+
+
+## Querying user's GitHub login name
+
+Send a request to the URL below. The user's GitHub login is returned as a string.
+
+```
+GET http://193.190.127.184:8042/user/login/{token}
+```
+
+## Querying a user's email
+
+
+Send a request to the URL below. The user's GitHub email is returned as a string.
+
+```
+GET http://193.190.127.184:8042/user/email/{token}
+```
+
+## Getting the user's repositories
+
+To grab a list of a user's repositories, send a request to the URL below.
+
+```
+GET http://193.190.127.184:8042/user/repo-list/{token}
+```
