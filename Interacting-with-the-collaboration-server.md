@@ -96,3 +96,5 @@ GET http://193.190.127.184:8042/repo/has-lock/{owner}/{repoName}/{token}/{filePa
 POST http://193.190.127.184:8042/repo/request-lock/{owner}/{repoName}/{token}/{filePath}
 POST http://193.190.127.184:8042/repo/relinquish-lock/{owner}/{repoName}/{token}/{filePath}
 ```
+
+The `has-lock` and `request-lock` APIs return a Boolean value: `true` means that the lock is assigned to the user, `false` means the opposite.
