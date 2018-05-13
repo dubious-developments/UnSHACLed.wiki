@@ -108,3 +108,19 @@ PUT http://193.190.127.184:8042/repo/file/{repo-owner}/{repo-name}/{token}/{file
 ```
 
 Attach the (updated) file contents as the request's body. A well-formed request will return HTTP 200 (OK) if an existing file was updated or HTTP 201 (Created) if a new file was created.
+
+## Workspaces
+
+To allow users to roam from one device to the other and still leave their editor in a consistent state, the server supports storing and retrieving workspaces.
+
+To set the contents of an authenticated user's workspace, send the following request with the workspace contents as the request body.
+
+```
+PUT http://193.190.127.184:8042/workspace/{token}
+```
+
+To fetch the contents of an authenticated user's workspace, send the following request. The workspace is returned as a string.
+
+```
+GET http://193.190.127.184:8042/workspace/{token}
+```
