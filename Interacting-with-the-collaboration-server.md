@@ -109,6 +109,42 @@ PUT http://193.190.127.184:8042/repo/file/{repo-owner}/{repo-name}/{token}/{file
 
 Attach the (updated) file contents as the request's body. A well-formed request will return HTTP 200 (OK) if an existing file was updated or HTTP 201 (Created) if a new file was created.
 
+### Polling a file for changes
+
+Authenticated users may want to stay up to date with the latest version of a file. A specialized API exists for just this purpose.
+
+```
+GET http://193.190.127.184:8042/repo/poll-file/{owner}/{repoName}/{token}/{filePath}
+```
+
+To allow for efficient polling, a timestamp can optionally be included as the request body. If the timestamp is omitted, the server acts as if the epoch was provided as a timestamp.
+
+If the file referenced by the request has been updated since the timestamp in the request, the server's response will state that. It will also include the contents of the latest version of the file.
+
+```json
+{
+  "isModified": true,
+  "lastChange": "2018-05-13T09:14:12.1477890-06:00",
+  "contents": "Edit for file polling testing purposes"
+}
+```
+
+Otherwise, the server's response will omit the `contents` field.
+
+```json
+{
+  "isModified": false,
+  "lastChange": "2018-05-13T09:14:12.1477890-06:00"
+}
+```
+
+From the client's perspective, the polling workflow is designed to work like so:
+
+  1. Created a timestamp string variable and set it to the empty string.
+  2. Poll the file and include the timestamp variable as the request body. If the file has changed, update the client's state. Regardless of whether the file has changed, set the timestamp variable to the `lastChanged` field of the server's reply to the poll.
+  3. Wait for a while.
+  4. Go to step two.
+
 ## Workspaces
 
 To allow users to roam from one device to the other and still leave their editor in a consistent state, the server supports storing and retrieving workspaces.
