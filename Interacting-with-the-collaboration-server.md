@@ -98,3 +98,13 @@ POST http://193.190.127.184:8042/repo/relinquish-lock/{owner}/{repoName}/{token}
 ```
 
 The `has-lock` and `request-lock` APIs return a Boolean value: `true` means that the lock is assigned to the user, `false` means the opposite.
+
+### Creating or updating a file
+
+A user that holds a lock on a file can update or create that file (a lock can be acquired on a file that doesn't exist yet; in fact, a lock *must* be acquired *before* creating a file). The API to do so is fairly straightforward.
+
+```
+PUT http://193.190.127.184:8042/repo/file/{repo-owner}/{repo-name}/{token}/{file-name}
+```
+
+Attach the (updated) file contents as the request's body. A well-formed request will return HTTP 200 (OK) if an existing file was updated or HTTP 201 (Created) if a new file was created.
