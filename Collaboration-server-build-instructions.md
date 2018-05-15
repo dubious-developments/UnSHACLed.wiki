@@ -50,8 +50,16 @@ That kind of leaves us in a bind. But all is not lost.
 
 ### Running fully automated tests
 
-To run the fully automated tests, execute the following command:
+To run the fully automated tests, execute the command below. These tests will host the server locally with an in-memory content tracker (as opposed to a GitHub content tracker implementation) and then run all manual tests against that instance. If these tests pass, you can be reasonably confident that your changes will work on the production server. 
 
 ```bash
 $ python3 test/auto_server_tests.py
+```
+
+### Running semi-automated tests
+
+To run the semi-automated tests and use the actual GitHub API instead of an in-memory content tracker implementation, execute the command below. The tests will always run against the production server, so keep that in mind; you can't run the manual tests until _after_ you've deployed the collaboration server to production.
+
+```bash
+$ python3 test/manual_server_tests.py
 ```
