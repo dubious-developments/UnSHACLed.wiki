@@ -1,3 +1,5 @@
+If you're looking for the collaboration server's source code, that's in [a separate repository](https://github.com/dubious-developments/UnSHACLed-collaboration-server).
+
 ## Dependencies
 
 Building the collaboration server is super easy, provided you have the right tools. The subsections below detail how to install these dependencies on Debian-based distributions and Mac OS X.
