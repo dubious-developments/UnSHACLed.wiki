@@ -12,4 +12,4 @@ In addition, we also have a bunch of developer docs:
     - [Build instructions](Collaboration-server-build-instructions) for the server.
     - A [guide](Interacting-with-the-collaboration-server) to using the collaboration server, aimed at people building a client.
   * Selenium testing
-    - A [handy guide](Selenium-tests:-how-to) for building and running the Selenium tests.
+    - A [handy guide](Selenium-tests-how-to) for building and running the Selenium tests.
