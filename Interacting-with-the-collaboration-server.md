@@ -79,6 +79,16 @@ GET http://193.190.127.184:8042/user/repo-list/{token}
 
 ## File access
 
+### Listing all files
+
+To get a list of all files in a repository, send a request to the URL below.
+
+```
+GET http://193.190.127.184:8042/repo/file-names/{repo-owner}/{repo-name}/{token}
+```
+
+The response body to that request consists of a list of strings, each representing a path to a file.
+
 ### Reading a file
 
 To request a file as text from a repository, send a request to the URL below.
@@ -144,6 +154,16 @@ From the client's perspective, the polling workflow is designed to work like so:
   2. Poll the file and include the timestamp variable as the request body. If the file has changed, update the client's state. Regardless of whether the file has changed, set the timestamp variable to the `lastChanged` field of the server's reply to the poll.
   3. Wait for a while.
   4. Go to step two.
+
+### Creating a repository
+
+You can ask the client to create a repository by sending a request to the URL below. The resulting repository's owner will be the account of the user associated with the token. Does nothing if the repository already exists.
+
+```
+POST http://193.190.127.184:8042/repo/create-repo/{repo-name}/{token}
+```
+
+The resulting response body consists of the repository slug of the newly created or pre-existing repository, that is, it is `{repo-owner}/{repo-name}`.
 
 ## Workspaces
 
