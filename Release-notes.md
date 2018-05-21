@@ -150,3 +150,29 @@ Specifically for the GUI, the following additions were made:
 
 Note: There is currently a problem with the save button: the opened files are shown multiple times. However, this bug had already been found and fixed and will be integrated into the next release.
 
+## Release 1.0
+
+This release can be found [here](https://github.com/dubious-developments/UnSHACLed-waterfall/releases/tag/v1.0).
+
+The app (in its released version) can still be accessed at [http://193.190.127.184/](http://193.190.127.184/).
+
+The current release features some GUI improvements, finished in graph editing and collaboration.
+
+* Regarding the UI: 
+   * Again lots of small changes have happened based on user feedback.
+   * Added additional shortcuts for graph usage.
+   * Added global state (for storing the log in token e.g.).
+
+* The last features necessary to edit graphs are now available:
+   * Adding and removing rows.
+   * Changing existing rows.
+
+* Regarding collaboration (server). On the server now runs an API, listening to client requests. The requests are one of the following types:
+   * Github authentication: this contains the logging in and logging out functionality. Here our server receives requests from our client and sends the corresponding call to the github API.
+   * Github file actions: these are all actions regarding github files (e.g. loading/saving files, changing folders, ...). Again our server acts as an intermediary, receiving requests from the client and sending corresponding requests to the github API.
+   * Locking: this contains actions like acquiring and release locks, but methods for asking for changes regarding non-locked files as well (these could be changed by another user, who has the lock on the file).
+
+* Regarding collaboration (client):
+   * The log in page now uses github authentication.
+   * The buttons for interaction with github are now functional.
+   * A polling mechanism for collaboration. This asks every 10 seconds for changes of the files where the user currently does not have a lock on. More explanation on locks follows below in the collaboration section.
