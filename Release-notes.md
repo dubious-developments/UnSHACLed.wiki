@@ -175,4 +175,5 @@ The current release features some GUI improvements, finished in graph editing an
 * Regarding collaboration (client):
    * The log in page now uses github authentication.
    * The buttons for interaction with github are now functional.
-   * A polling mechanism for collaboration. This asks every 10 seconds for changes of the files where the user currently does not have a lock on. More explanation on locks follows below in the collaboration section.
+   * When attempting to edit a graph (belonging to a certain file), the app first asks for a lock on that file. If granted, the user does not notice he has a lock and can edit all he wants. If refused, he gets notified that another user is editing the file.
+   * A polling mechanism for collaboration. This asks every 10 seconds for changes of the files where the user currently does not have a lock on. After receiving those changes they files in the editor are updated.
