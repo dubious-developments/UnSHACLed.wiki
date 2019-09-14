@@ -21,16 +21,6 @@ These are my personal development goals:
 * **Be more active in meetings and reviews.** I tend to be more of a passive type in meetings. Most of the time I only listen, and I do not really participate in the discussions. That is why I have chosen for the role of secretary for the second part of the project, so that I can work on these skills. At the end I would like to be more confident in meetings, and take more initiative.
 	This means that I will try to steer meetings and reviews in the right direction and prepare them beforehand. I plan to take notes during meetings while keeping track of the time so all important affairs can be addressed among other things.
 
-## Alexander De Seranno
-
-* **Agile software development.** I sometimes have the tendency to procrastinate on deadlines. I believe that by following the agile
-development principles, I will be able to overcome this and also benefit from it for future projects
-and work.
-
-* **TypeScript.** In the past I have always shied away from JavaScript languages and front end development in
-general. This project is a good opportunity for me to get more experience in this domain since our
-project will be a client side web app written in TypeScript.
-
 ## Jens Jocqué
 
 * **User friendly development skills** When coding an user interface I always tried to make it easy to use without really paying special attention to it. Now, since we are developing an IDE and one of our most important quality attributes is usability this becomes even more important. 
